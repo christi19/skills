@@ -1,0 +1,25 @@
+# Tecnología/software
+Fecha base: 23/12/2026. Candidatos de diseño HIP para investigar, no efecto demostrado. Verifica contraste y marca; no atribuyas CSS, CWV, ventas, móvil ni accesibilidad a una página por su extracción textual.
+
+## Matriz operativa
+| Nicho / objetivo | Cliente, necesidad/barreas y estado | Dirección visual candidata (H) | Arquitectura y copy / CTA / confianza (O→H) | Validación / riesgos |
+|---|---|---|---|---|
+| Tecnología/software: activar prueba o lead calificado | Pyme/dirección técnica, equipo de producto o comprador individual; quiere conocer beneficio, caso real, integración, precio, soporte, seguridad y tiempo de implementación. Puede sentir ansiedad técnica o escepticismo ante promesas. Transmitir precisión, claridad y control, no “futurismo” gratuito. | Fondo claro #F8FAFC, texto #172033, indicador o CTA #1D4ED8; alternativa sobria oscura #111827 con texto claro (no obligación). Retícula modular, tarjetas para casos; bordes claros; tipografía sans legible con números/tablas; fotografía de equipo, captura real del producto, diagrama de flujo simple; iconos funcionales SVG; densidad media, agrupada por tarea. | Hero = resultado + público + mecanismo demostrable; interfaz con caso típico; beneficios y casos por rol; integraciones, requisitos, precios si aprobados, proceso de implantación/soporte; CTA probar/demo/solicitar diagnóstico según modelo de compra; evidencia verificable como casos, logos con permiso, políticas, resultados con metodología. WB01–06. | Test 5 s “qué hace, para quién, qué sigue”; tareas encontrar precio/integración, alta/demo con móvil; medir activación y lead calificado (no solo clics), tiempo/éxito. Evitar gradientes/animaciones pesados, capturas ilegibles, claims de IA y seguridad sin base, falsa prueba gratuita. |
+
+## Referentes primarios (observación semántica)
+| ID | Nicho / sitio / URL | Hallazgo documentado en página y aprendizaje no causal |
+|---|---|---|
+| WB01 | Software — [Notion](https://www.notion.com/) | Hero: conocimiento del equipo como contexto de sus agentes; dos rutas CTA, prueba sin costo y solicitud de demo. Navegación por producto, enterprise, tipos de cliente, precios y recursos educativos. Sección con historias de equipos y etiquetas de logos conocidos; logos no prueban éxito comercial. En modo PLG y venta asistida, ofrecer rutas diferenciadas según intención. |
+| WB02 | Software — [Linear](https://linear.app/) | Hero sintetiza trabajo de planear, construir y revisar; comienzo y contacto comercial. Demuestra la interfaz mediante una tarea de mejora del resumen de un viaje; después jerarquiza cuatro pasos del flujo de trabajo. Testimonios identificados e integraciones. Aprendizaje: ejemplificar una tarea concreta, no una lista aislada de funcionalidades. |
+| WB03 | Software — [Figma](https://www.figma.com/) | Promesa central de lienzo creativo; acceso de prueba y ventas. Menús por productos, casos, roles, organizaciones, comunidad y aprendizaje; sección de logos de equipos como Airbnb, Mercado Libre y GitHub. Permite distintas entradas cuando los públicos tienen trabajos distintos; cuidar no saturar navegaciones pequeñas. |
+| WB04 | Software — [Slack](https://slack.com/) | Promesa: colaboración de personas y agentes en canales; comienzo y elección de plan. Logos identificados, ejemplos de interfaz con consultas y automatizaciones descritos en alt, animación con controles de pausa/reproducción. Muestra situaciones de negocio y no solo características; controles de movimiento observados, no certificación de accesibilidad. |
+| WB05 | Software — [HubSpot](https://www.hubspot.com/) | Navegación por módulos, casos de uso y tamaño de organización; demo y comienzo gratuito. Buscador, selector de idioma, enlace de soporte, casos de clientes, control de contraste anunciado. Publica métricas de resultados de clientes que requieren revisar metodología. Aprendizaje: traducir producto complejo a objetivos del rol. |
+| WB06 | Software — [SOIN Costa Rica](https://www.soin.co.cr/) | Hero orientado a crear soluciones tecnológicas, experiencia declarada de más de cuatro décadas; CTA de conversar y menús empresa, unidades de negocio, socios, casos de éxito, blog, contacto. Imagen presente pero sin descripción útil de su apariencia. Localización y trayectoria ayudan a identificar qué demostrar para servicios a medida. |
+
+Antes de decidir en el negocio real, confirma objetivo, público y oferta; inspecciona páginas rendereadas actuales, especialmente móvil, y prueba la ruta a conversión.
+
+## Muestra visual de escritorio (OBS-visual)
+Chrome 1363×936, 23/12/2026. Observación puntual; sin móvil, WCAG integral, CWV, conversión.
+- WB06
+- https://www.soin.co.cr/
+- Cabecera negra visual con links blancos #FFFFFF Montserrat 18px; hero carrusel azul oscuro sobre foto de manos/tablet con gráficos, título blanco 55px 300/700, CTA contorno radio 24px/18px, sección siguiente #005587; otro slide fuera viewport #003B5C. Barra horizontal visible; eficacia del carrusel no demostrada.

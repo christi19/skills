@@ -1,0 +1,25 @@
+# Servicios financieros
+Fecha base: 23/12/2026. Candidatos de diseño HIP para investigar, no efecto demostrado. Verifica contraste y marca; no atribuyas CSS, CWV, ventas, móvil ni accesibilidad a una página por su extracción textual.
+
+## Matriz operativa
+| Nicho e IDs | Audiencia, necesidad, estado emocional y objeciones | Candidato visual y por qué (H) | Arquitectura, texto, CTA y seguridad | Validación |
+|---|---|---|---|---|
+| Servicios financieros D21–25 | Cliente busca comparar costo real, elegibilidad, condiciones, seguridad y acceso; inquietud por cargos, fraude, manejo de fondos y requisitos, dudas sobre aprobación. | Fondo #F7F9FA, texto #132B38, acento #125E55 o #254C83 según marca y contraste; tarjetas comparables con bordes discretos, sans legible y numerales claros, diagramas de proceso y fotos de uso real sólo si aportan contexto. Iconos escudo/ayuda/documento con etiqueta; densidad media y tabla de costos. No insinuar solvencia mediante color o insignias inventadas. | Separar portal privado e información comercial. Comparación de productos/fees, moneda/interés/plazo/fecha, condiciones y riesgos visibles, pasos y documentación requerida, asesoría y acceso seguro en dominio oficial. CTA consultar elegibilidad o cotizar sin afirmar aprobación. Verificar regulación local y divulgaciones aplicables en fuente oficial CR antes de publicar, nunca copiar referencias FDIC de USA ni ocultar costos. | Comprobar comprensión con tareas de identificar costo, plazos, requisitos y riesgos; medición de inicio/fin solicitud, elegibilidad y consultas de soporte, no optimizar sólo clics. Seguridad/privacidad y transparencia bloquean GO si fallan. Actualizar cambios y tasas con fecha y fuente real. |
+
+## Referentes primarios (observación semántica)
+| ID | Nicho / empresa y URL exacta | Observación verificable y deducción limitada |
+|---|---|---|
+| D21 | Servicios financieros / [Chase](https://www.chase.com/) | Render textual parcial: garantía FDIC declarada para su jurisdicción; navegación personal/negocios/comercial; inicio seguro, mostrar contraseña, recuperar usuario, acceso sin contraseña. Resto mostraba carga; no atribuir hero/conversión. Patrón: separar operativa del cliente y adquisición, no extrapolar garantía USA a CR. |
+| D22 | Servicios financieros / [Capital One](https://www.capitalone.com/) | Navegación tarjetas/cuentas/auto/negocios; inicio seguro y advertencia de no recordar usuario en equipo compartido; hero de preaprobación y comprobación elegibilidad, comparar productos y herramientas. Alt muestra tarjeta y personas en contextos financieros. Afirmaciones condiciones deben verificarse para cada producto. |
+| D23 | Servicios financieros / [BAC CR](https://www.baccredomatic.com/es-cr) | Identificación país y banca personas; tarjetas, distintos objetivos de ahorro, cuentas digitales; fotografía/imagen de tarjetas descrita en alt, CTA solicitar/ver más. Segmentación por beneficio del producto; no copiar porcentajes/promesas. |
+| D24 | Servicios financieros / [Wise](https://wise.com/) | Edición localizada Reino Unido; navegación personal/negocio/plataforma, precios, abrir cuenta y enviar dinero, transferencias multidivisa, seguridad y salvaguarda, reseñas, imágenes de casos cotidianos descritas en alt. No inferir disponibilidad/condiciones en CR. |
+| D25 | Servicios financieros / [BCR CR](https://www.bancobcr.com/wps/portal/bcr) | Menú personas/pymes/empresas; CTA oficina virtual y solicitudes, productos, estados financieros, transparencia, tipo de cambio con fecha de actualización, ayuda virtual; campañas e imágenes descritas. Tipos de cambio de extracción desactualizados respecto a fecha de consulta: no reutilizar cifras. Patrón: dar fecha y fuente a datos dinámicos. |
+
+Antes de decidir en el negocio real, confirma objetivo, público y oferta; inspecciona páginas rendereadas actuales, especialmente móvil, y prueba la ruta a conversión.
+
+## Muestra visual de escritorio (OBS-visual)
+Chrome 1363×936, 23/12/2026. Observación puntual; sin móvil, WCAG integral, CWV, conversión.
+- D23
+- [BAC Costa Rica](https://www.baccredomatic.com/es-cr)
+- Primera navegación redirigió a selector regional (panel fotografía niño, panel país con bandera y tarjetas blancas; campaña marca roja). Luego selección Costa Rica por enlace, se verificó URL exacta. Header blanco, logo rojo visual (HEX no extraído), texto de links #1075BB, CTA de banca en línea #1075BB fondo, #FFFFFF texto, 16px/500, radio 0; CTA abrir cuenta fondo blanco, texto azul #1075BB. Fuente Graphik; segmentación nav personas/pymes/empresas gris #6D6E71/14 px. Hero campaña temporal de marchamo con foto de auto y personas, pestañas de promociones; consentimiento cookies al pie.
+- Separa visualmente cuenta activa vs adquisición; acceso existente con candado visible. El rojo marca y azul acción coexisten, refutando fórmula cromática única bancaria. El selector regional es pertinente para jurisdicción; no imponerse en negocio local monopaís. Campañas, precios y promoción nunca reutilizados sin verificar vigencia.
